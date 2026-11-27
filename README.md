@@ -26,16 +26,18 @@ SQL (SQLite, aggregation feature engineering) · Python/Pandas ·
 Scikit-learn · XGBoost · imbalanced-learn (SMOTE) · SHAP · FastAPI
 
 ## Architecture
-'''
+
+```text
 loan-default-risk/
 ├── src/
-│ ├── logger.py, exception.py, utils.py
-│ ├── components/ (ingestion, transformation, training, evaluation)
-│ └── pipeline/ (train_pipeline, predict_pipeline)
+│   ├── logger.py, exception.py, utils.py
+│   ├── components/ (ingestion, transformation, training, evaluation)
+│   └── pipeline/ (train_pipeline, predict_pipeline)
 ├── app.py (FastAPI serving layer)
 ├── artifacts/ (generated: model, preprocessor, SHAP plot)
-└── config/config.yaml
-'''
+└── config/
+    └── config.yaml
+```
 
 ## How to Run
 
